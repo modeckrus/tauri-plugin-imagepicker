@@ -1,0 +1,18 @@
+{
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "linkedProjects": ["examples/tauri-app/Cargo.toml"],
+        "procMacro": {
+          "enable": true
+        }
+      }
+    }
+    // "kotlin-lsp": {
+    //   "binary": {
+    //     "path": "kotlin-lsp",
+    //     "arguments": ["--stdio"]
+    //   }
+    // }
+  }
+}

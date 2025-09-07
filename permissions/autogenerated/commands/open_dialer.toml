@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-open-dialer"
+description = "Enables the open_dialer command without any pre-configured scope."
+commands.allow = ["open_dialer"]
+
+[[permission]]
+identifier = "deny-open-dialer"
+description = "Denies the open_dialer command without any pre-configured scope."
+commands.deny = ["open_dialer"]
